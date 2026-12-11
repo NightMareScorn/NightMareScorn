@@ -1,6 +1,6 @@
 # Thuận Nguyễn - Game Product / Game Design
 
-Sinh viên năm 3 Kỹ thuật Phần mềm, UIT. Mình quan tâm đến câu hỏi **"build gì, và vì sao"**: đặt mục tiêu bằng con số, cho người thật chơi, đọc kết quả rồi quyết định giữ, sửa hay cắt.
+Sinh viên năm 3 Kỹ thuật Phần mềm, UIT. Chú trọng: đặt mục tiêu bằng con số, cho người thật chơi, đọc kết quả rồi quyết định giữ, sửa hay cắt.
 
 **Liên hệ:** NightMareScorn@gmail.com
 
