@@ -6,6 +6,8 @@ Sinh viên năm 3 Kỹ thuật Phần mềm, UIT. Chú trọng: đặt mục ti�
 
 ---
 
+📄 [Teardown: Tower Defense Simulator](https://github.com/NightMareScorn/NightMareScorn/blob/main/teardown.md)
+
 ## ⭐ Sightless: game hành động 2D "đánh bằng tai" (Unity, đang làm)
 Đồ án môn Thiết kế game - **solo project** - 10/2026 → nay - (https://github.com/NightMareScorn/Sightless)
 
